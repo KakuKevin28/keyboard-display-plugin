@@ -1,0 +1,8 @@
+# 截图与工具产物
+.dsh-tool-vision/
+
+# 编译中间产物
+bin/
+obj/
+*.pdb
+*.user
